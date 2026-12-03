@@ -199,7 +199,7 @@
                 "logAnalytics": {
                     "type": "string",
                     "default": "",
-                    "enum": ["v1", "v2"],
+                    "enum": ["v1", "v2", "v3"],
                     "title": "The logAnalytics Schema"
                 },
                 "network": {
