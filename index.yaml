@@ -3,6 +3,17 @@ entries:
   connector:
   - apiVersion: v1
     appVersion: latest
+    created: "2026-12-03T16:11:27.953635059Z"
+    description: Twingate Connector helm chart
+    digest: ee5435681ea28550c87c2d1acafe3e79cba5a93a4939898a7576f3042134b49b
+    home: https://www.twingate.com
+    icon: https://www.twingate.com/twingate.png
+    name: connector
+    urls:
+    - https://twingate.github.io/helm-charts/packages/connector-0.1.36.tgz
+    version: 0.1.36
+  - apiVersion: v1
+    appVersion: latest
     created: "2026-08-04T19:18:04.330985045Z"
     description: Twingate Connector helm chart
     digest: fa0d27625c5b90d7fc6097995f410d9f40ef2d1b5c0cb314ae7f3079f10225c7
@@ -277,4 +288,4 @@ entries:
     urls:
     - https://twingate.github.io/helm-charts/packages/connector-0.1.9.tgz
     version: 0.1.9
-generated: "2026-08-04T19:18:04.329818326Z"
+generated: "2026-12-03T16:11:27.952745319Z"

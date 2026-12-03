@@ -70,7 +70,7 @@ spec:
             - name: TWINGATE_LOG_LEVEL
               value: "3"
             - name: TWINGATE_LOG_ANALYTICS
-              value: v2
+              value: v3
           securityContext:
             allowPrivilegeEscalation: false
             capabilities:
